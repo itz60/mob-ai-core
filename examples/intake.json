@@ -1,0 +1,45 @@
+[
+  {
+    "source": "https://example.org/opportunities/recorded-interview?utm_source=sample",
+    "title": "Recorded interview invitation (fictional)",
+    "evidence": "Synthetic example: pre-recorded audio interview submissions; terms and identity unverified.",
+    "category": "radio",
+    "requires_live_appearance": false,
+    "kind": "exposure",
+    "advertised_compensation": null,
+    "posted": "2026-12-27",
+    "ratings": {"credibility": 8, "fit": 20, "pay": 0, "network": 5, "clarity": 7},
+    "flags": ["uncertain_identity"]
+  },
+  {
+    "source": "https://example.org/opportunities/licensing-brief",
+    "title": "Remote instrumental licensing brief (fictional)",
+    "evidence": "Synthetic example: remote licensing inquiry, not an actual listing.",
+    "category": "sync",
+    "requires_live_appearance": false,
+    "kind": "paid",
+    "advertised_compensation": "USD 200 (fictional example)",
+    "posted": "2026-12-23",
+    "ratings": {"credibility": 14, "fit": 22, "pay": 10, "network": 7, "clarity": 8},
+    "flags": ["rights_unconfirmed"]
+  },
+  {
+    "source": "https://example.org/opportunities/remote-artwork",
+    "title": "Remote artwork commission (fictional)",
+    "evidence": "Synthetic example: remote digital artwork brief.",
+    "category": "artwork_commission",
+    "requires_live_appearance": false,
+    "kind": "unknown",
+    "advertised_compensation": null,
+    "posted": null,
+    "ratings": {"credibility": 10, "fit": 20, "pay": 0, "network": 5, "clarity": 7},
+    "flags": []
+  },
+  {
+    "source": "https://example.org/opportunities/stage",
+    "title": "Stage booking (fictional)",
+    "evidence": "Synthetic example of an excluded live appearance.",
+    "category": "radio",
+    "requires_live_appearance": true
+  }
+]
